@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "e474b9dee781164da4546d246566a52876daa506",
+    "author": "Dirk Seidensticker <dirk.seidensticker@gmail.com>",
+    "time": "2026-12-18T12:04:59Z",
+    "files": 13,
+    "merge": true,
+    "message": "Merge pull request #173 from dirkseidensticker/struckec14sweden\n\nadded getter parser for stucker c14 sweden dataset"
+  },
+  "repo": "https://github.com/ropensci/c14bazAAR",
+  "pkg": "c14bazAAR",
+  "time": "2026-12-18T13:40:21Z"
+}
